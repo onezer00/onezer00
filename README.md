@@ -38,7 +38,6 @@
 ---
 <!--START_SECTION:badges-->
 [![Achieve New Heights with Microsoft Gen AI, Copilot Mega Event—Participant](https://images.credly.com/size/80x80/images/fab60919-f6e6-44a6-b33e-1f8bb9637557/image.png)](https://www.credly.com/badges/9517532c-602a-4600-bea3-6a6c5fa7d0d7)
-[![IBM Generative & Agentic AI Foundation](https://images.credly.com/size/80x80/images/95ae9d80-bc45-40fa-84a1-45cba63bd44b/IBM-Generative-and-Agentic-AI-Foundation.png)](https://www.credly.com/badges/26ff0043-14dd-44ed-8ae7-ffd05201cc88)
 [![IBM Delivery Central Platform Foundations](https://images.credly.com/size/80x80/images/bef4952f-f3d5-49e8-895f-072149aad1a7/image.png)](https://www.credly.com/badges/893e10c6-feb1-4e92-b00c-89ac4d0d411b)
 [![Power Skills - Communication, Presentation, Collaboration, and Problem Solving](https://images.credly.com/size/80x80/images/e76b1621-165a-4998-b854-f500ec3c45e1/69e9d5aebecc0c6c0c5dfb6b.png)](https://www.credly.com/badges/5dcd1ee5-d7fc-4106-a55c-e17f42bb5cd2)
 [![IBM Agile Explorer](https://images.credly.com/size/80x80/images/a972f054-be07-4845-85c7-95c8d11852f5/IBM-Agile-Explorer.png)](https://www.credly.com/badges/3e6ca60f-2145-4f2e-91c4-85e1daf569e1)
@@ -56,6 +55,7 @@
 [![IBM Consulting Way Habits - Foundational](https://images.credly.com/size/80x80/images/2d07eb92-26fd-4b4c-b3a4-3283bf9dcf74/IBM-Consulting-Way-Habits---Foundational.png)](https://www.credly.com/badges/24562415-31b6-45cf-a1ee-9cd0f71f3c25)
 [![IBM Garage Essentials](https://images.credly.com/size/80x80/images/fb718a87-6d0d-4a6d-8068-677f1bec78f2/IBM_Garage_Essentials.png)](https://www.credly.com/badges/8e83a7e2-c39e-4647-bd5e-eb8df166eebc)
 [![IBM Garage Foundation](https://images.credly.com/size/80x80/images/9beccf39-df2f-4025-b971-3a7ec6dfdbfa/image.png)](https://www.credly.com/badges/29d0bc0b-096e-4ca5-9b18-a6da3a297b15)
+[![IBM Generative & Agentic AI Foundation](https://images.credly.com/size/80x80/images/95ae9d80-bc45-40fa-84a1-45cba63bd44b/IBM-Generative-and-Agentic-AI-Foundation.png)](https://www.credly.com/badges/26ff0043-14dd-44ed-8ae7-ffd05201cc88)
 <!--END_SECTION:badges-->
 ---
 ### Coisas que eu ouvi recentemente 🎧
